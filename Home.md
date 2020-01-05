@@ -1,2 +1,2 @@
 # Welcome to the Necromantus wiki!
-> More coming soon!
+so...this, I guess?
