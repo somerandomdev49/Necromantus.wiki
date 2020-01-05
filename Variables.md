@@ -5,10 +5,11 @@ So, a variable is a value with a name. To create a variable, we use `let` syntax
 ```js <!—- hehe, hack that syntax highlighting  —>
 let meaning = 42;
 let name = "Andrew";
-let hello = 10;
+let hello = 12 + 13;
 ```
 Variables can also be changed:
 ```js
 meaning = "🤔";
 name = "dz";
 ```
+
