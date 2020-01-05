@@ -1,0 +1,14 @@
+# Variables in Necromantus.
+> Types will be here someday... 😃
+
+So, a variable is a value with a name. To create a variable, we use `let` syntax. Here are some examples:<br>
+```js <!—- hehe, hack that syntax highlighting  —>
+let meaning = 42;
+let name = "Andrew";
+let hello = 10;
+```
+Variables can also be changed:
+```js
+meaning = "🤔";
+name = "dz";
+```
