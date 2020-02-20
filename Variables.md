@@ -15,7 +15,7 @@ name = "dz";
 
 And you can use them wherever you want:
 ```js
-let web = memes + stackoverflow + computers;
+let web = memes + stackoverflow + computers + 420 + 69;
 c = b*b + a*a / (a + b);
 ```
 
